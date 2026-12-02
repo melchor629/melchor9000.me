@@ -57,6 +57,12 @@ const nextConfig: NextConfig = {
   output: 'standalone',
   reactStrictMode: true,
   reactCompiler: false,
+  agentRules: false,
+
+  experimental: {
+    agentFeedback: false,
+    agentUpgrade: false,
+  },
 }
 
 const withMDX = createMDX({

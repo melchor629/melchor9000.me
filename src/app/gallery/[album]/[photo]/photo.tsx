@@ -22,7 +22,7 @@ export default function Photo({ height, title, url, width }: PhotoProps) {
         width={width}
         height={height}
         sizes="100vw"
-        priority
+        preload
         quality={90}
         fit="contain"
         onLoad={useCallback(() => setImageLoading(false), [])}

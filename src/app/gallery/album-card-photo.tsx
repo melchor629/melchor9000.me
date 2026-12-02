@@ -23,7 +23,7 @@ export default function AlbumCardPhoto({ assetId, thumbHash, thumbUrl }: Props) 
         alt="Image that represents the album"
         sizes="(min-width: 400px) 315px, 100vw"
         fill
-        priority
+        preload
         fit="cover"
         placeholder={thumbHash ? 'blur' : 'empty'}
         blurDataURL={thumbHash ? thumbHashToDataURL(Buffer.from(thumbHash, 'base64')) : undefined}

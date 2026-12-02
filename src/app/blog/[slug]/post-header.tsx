@@ -39,7 +39,7 @@ export default function PostHeader({ blogPost }: { readonly blogPost: BlogEntry 
           alt="Blog post cover"
           fill
           fit="cover"
-          priority
+          preload
         />
       </PostCoverFigure>
       <Box

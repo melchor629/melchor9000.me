@@ -89,7 +89,7 @@ const NowListeningSvg = ({ artistName, imageUrl, songName, status }: NowListenin
 
 export const GET = async (_: Request, { params }: { params: Promise<{ user?: string }> }) => {
   const user = (await params)?.user ?? 'melchor629'
-  const tracks = await getRecentTracks(user, 15)
+  const tracks = await getRecentTracks(user, 15).catch(() => null)
   if (tracks == null) {
     return new Response(null, { status: 404 })
   }

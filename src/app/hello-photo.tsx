@@ -68,7 +68,7 @@ export default function HelloPhoto({ random }: { readonly random: number }) {
         width={256}
         height={256}
         onContextMenu={nextPhoto}
-        priority
+        preload
       />
     </HelloPhotoContainer>
   )

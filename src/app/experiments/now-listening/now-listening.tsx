@@ -8,7 +8,7 @@ import TrackCard from './track-card'
 import Tricks from './tricks'
 
 export default async function NowListening({ user }: { readonly user: string }) {
-  const info = await getRecentTracks(user, 25)
+  const info = await getRecentTracks(user, 25).catch(() => null)
   if (info == null) {
     notFound()
   }

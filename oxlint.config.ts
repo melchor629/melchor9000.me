@@ -8,22 +8,19 @@ export default melchor629Oxlint({
   },
   jsx: true,
   ts: true,
-  additional: [
-    {
-      plugins: ['nextjs'],
-      options: {
-        typeCheck: true,
-      },
+  additional: {
+    plugins: ['nextjs'],
+    options: {
+      typeAware: true,
+      typeCheck: true,
     },
-    {
-      overrides: [
-        {
-          files: ['src/app/**/route.{ts,tsx}'],
-          rules: {
-            'import/prefer-default-export': 'off',
-          },
+    overrides: [
+      {
+        files: ['src/app/**/route.{ts,tsx}'],
+        rules: {
+          'import/prefer-default-export': 'off',
         },
-      ],
-    },
-  ],
+      },
+    ],
+  },
 })

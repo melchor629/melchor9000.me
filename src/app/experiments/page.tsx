@@ -30,7 +30,7 @@ export default function Experiments() {
         </Card>
 
         <Card>
-          <CardLinkArea href="/experiments/now-listening">
+          <CardLinkArea href="/experiments/now-listening" disabled>
             <CardHeader
               title="What I am listening to?"
               subheader="Show a list of recently played songs, as well as the current one. Presented in a simple design."

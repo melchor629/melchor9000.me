@@ -25,7 +25,8 @@ const itunesScrobbler = Object.freeze({
   },
   status: {
     started: '2016-12-20',
-    status: 'active',
+    status: 'archived',
+    finished: '2026-12-02',
   },
 } satisfies ProjectEntry)
 

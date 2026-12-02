@@ -8,7 +8,7 @@ const GalleryAlbumHeader = ({ album }: { readonly album: Album }) => (
       <StyledImage
         alt="Album primary photo"
         src={`/gallery/${album.id}/${album.coverAssetId}/original`}
-        priority
+        preload
         fill
         fit="cover"
       />

@@ -1,1 +1,1 @@
-export { GET } from '../../svg/route'
+export { GET } from '../../svg/_route'
